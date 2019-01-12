@@ -7,8 +7,8 @@ Unity is an android template mod that allows you to create an installer that wil
 1. Grab the latest build from the master branch of this repo
 2. Add you mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#magisk-modules). Note that minMagisk is 1530 for Unity - different from magisk module template/documentation
 3. Place your files in their respective directories in the system folder (where they'll be installed to). 2 exceptions to this:
-For apps: place in system/app/<APPNAME>/<APPNAME.apk>
-For vendor: ALWAYS place in system/vendor (regardless of target device vendor partition - unity takes care of this)
+For apps: place in `system/app/<APPNAME>/<APPNAME.apk>`
+For vendor: ALWAYS place in `system/vendor` (regardless of target device vendor partition - unity takes care of this)
 4. Modify config.sh for your mod (instructions for this are in the config.sh file) [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html)
 5. Modify the post-fs-data.sh, service.sh, and system.prop files in common as you would with any other magisk module
 6. Add sepolicies to common/sepolicy.sh in this format:
@@ -19,7 +19,7 @@ Syntax is the same as any magisk/supersu sepolicy statement. Quotes around these
 
 
 ### Due to the variance between devices and root solutions, there's quite a few functions and variables, some of which you can use for your mod:
-**Variables**
+**[Variables](https://github.com/Zackptg5/Unity/wiki/Variables)**
 **Functions**
 
 ## Changelog
