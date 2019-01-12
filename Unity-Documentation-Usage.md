@@ -17,16 +17,14 @@ Proper syntax for props is same as magisk module template: `prop.name=value`
 Syntax is the same as any magisk/supersu sepolicy statement. Quotes around these sepolicy statements are optional (unity takes care of that). [(See here for more details on sepolicy patching)](https://su.chainfire.eu/#selinux-policies-audits).
 7. Add any custom install logic to common/install.sh
 8. Add any custom uninstall logic to common/uninstall.sh
+9. Add any unity addons you want - follow the instructions in each one. **[They can be found here](https://github.com/Zackptg5/Unity-Addons)**
 
-### Important Notes About Above Instructions:
-* NOTE: MAKE SURE YOU LEAVE A BLANK LINE AT THE END OF EACH FILE
-* DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE
-* So all of the files you need to modify are located in the root and common folder of the zip
+* DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE - So all of the files you need to modify are located in the root and common folder of the zip
 
-### Due to the variance between devices and root solutions, there's quite a few functions and variables, some of which you can use for your mod:
+#### Due to the variance between devices and root solutions, there's quite a few functions and variables, some of which you can use for your mod:
 **[Variables](https://github.com/Zackptg5/Unity/wiki/Variables)**
+
 **[Functions](https://github.com/Zackptg5/Unity/wiki/Functions)**
 
+***
 ## [Changelog](https://github.com/Zackptg5/Unity/wiki/Changelog)
-
-## [Unity Addons](https://github.com/Zackptg5/Unity-Addons)
