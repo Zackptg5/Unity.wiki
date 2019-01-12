@@ -11,15 +11,22 @@ For apps: place in `system/app/<APPNAME>/<APPNAME.apk>`
 For vendor: ALWAYS place in `system/vendor` (regardless of target device vendor partition - unity takes care of this)
 4. Modify config.sh for your mod (instructions for this are in the config.sh file) [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html)
 5. Modify the post-fs-data.sh, service.sh, and system.prop files in common as you would with any other magisk module
+Proper syntax for props is same as magisk module template: `prop.name=value`
 6. Add sepolicies to common/sepolicy.sh in this format:
 `<Action> <source class> <target class> <permission class> { <permission1 permission2 permission3 etc.> }` 
 Syntax is the same as any magisk/supersu sepolicy statement. Quotes around these sepolicy statements are optional (unity takes care of that). [(See here for more details on sepolicy patching)](https://su.chainfire.eu/#selinux-policies-audits).
 7. Add any custom install logic to common/install.sh
 8. Add any custom uninstall logic to common/uninstall.sh
 
+### Important Notes About Above Instructions:
+* NOTE: MAKE SURE YOU LEAVE A BLANK LINE AT THE END OF EACH FILE
+* DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE
+* So all of the files you need to modify are located in the root and common folder of the zip
 
 ### Due to the variance between devices and root solutions, there's quite a few functions and variables, some of which you can use for your mod:
 **[Variables](https://github.com/Zackptg5/Unity/wiki/Variables)**
-**Functions**
+**[Functions](https://github.com/Zackptg5/Unity/wiki/Functions)**
 
-## Changelog
+## [Changelog](https://github.com/Zackptg5/Unity/wiki/Changelog)
+
+## [Unity Addons](https://github.com/Zackptg5/Unity-Addons)
