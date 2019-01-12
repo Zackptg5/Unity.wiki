@@ -27,4 +27,5 @@ Syntax is the same as any magisk/supersu sepolicy statement. Quotes around these
 **[Functions](https://github.com/Zackptg5/Unity/wiki/Functions)**
 
 ***
-## [Changelog](https://github.com/Zackptg5/Unity/wiki/Changelog)
+### [Support Thread](https://forum.xda-developers.com/android/software/module-audio-modification-library-t3579612)
+### [Changelog](https://github.com/Zackptg5/Unity/wiki/Changelog)
