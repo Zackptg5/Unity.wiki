@@ -1,3 +1,8 @@
+### v3.2 - 1.15.2019
+* Have device_check check vendor build props too, make case insensitive
+* Have unity detect if files are populated to install them (remove unecessary vars) - delete files for custom logic rather than setting vars to false from now on
+* Further cleanup
+
 ### v3.1 - 1.10.2019
 * Actually enforce minapi of 21
 * Bring util_functions more in line with magisk util_functions
