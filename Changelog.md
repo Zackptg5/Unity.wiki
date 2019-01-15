@@ -1,7 +1,7 @@
 ### v3.2 - 1.15.2019
 * Have device_check check vendor build props too, make case insensitive
-* Have unity detect if files are populated to install them (remove unecessary vars) - delete files for custom logic rather than setting vars to false from now on
-* Further cleanup
+* Have unity detect if files are populated to install them (remove unecessary vars) - delete files for custom logic rather than setting vars to false from now on (make sure you change your config.sh and script accordingly)
+* Further cleanup (if using install_script function, shebang and MODPATH are now automatically added so remove them from your script)
 
 ### v3.1 - 1.10.2019
 * Actually enforce minapi of 21
