@@ -9,7 +9,7 @@ Unity also uses bash rather than the older android shell to make your life even 
 1. Grab the latest build from the master branch of this repo
 2. Add you mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#magisk-modules). Note that minMagisk is 1530 for Unity - different from magisk module template/documentation
 3. Place your files in their respective directories in the system folder (where they'll be installed to). 2 exceptions to this:
-For apps: place in `system/app/<APPNAME>/<APPNAME.apk>`
+For apps: if the target device doesn't have a priv-app folder, all priv-app files will be installed to app instead
 For vendor: ALWAYS place in `system/vendor` (regardless of target device vendor partition - unity takes care of this)
 4. Modify config.sh for your mod (instructions for this are in the config.sh file) [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html)
 5. Modify the post-fs-data.sh, service.sh, and system.prop files in common as you would with any other magisk module
