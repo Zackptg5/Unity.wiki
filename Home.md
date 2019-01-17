@@ -22,6 +22,7 @@ Syntax is the same as any magisk/supersu sepolicy statement. Quotes around these
 9. Add any unity addons you want - follow the instructions in each one. **[They can be found here](https://github.com/Zackptg5/Unity-Addons)**
 
 * DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE - So all of the files you need to modify are located in the root and common folder of the zip
+* Note that you can delete any of the above listed files in the common folder if you're not using them
 
 #### Due to the variance between devices and root solutions, there's quite a few functions and variables, some of which you can use for your mod:
 **[Variables](https://github.com/Zackptg5/Unity/wiki/Variables)**
