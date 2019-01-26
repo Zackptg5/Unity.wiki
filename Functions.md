@@ -13,10 +13,10 @@ To add as post-fs-data script: Ex: install_script -p $INSTALLER/common/script.sh
 To add as late_start service script: install_script -l $INSTALLER/common/script.sh
 * **cp_ch** - Copies/installs file/directory to target, backs up existing target file(s) if applicable, makes any needed folders if they don't already exist, and can set permissions if you specify them (Pretty nice huh?). Ex: `cp_ch $INSTALLER/file $UNITY$SYS/file`
 Has 3 different flags:
-**-r**: copy recursively. Use this to copy a folder. Ex: `cp_ch -r $INSTALLER/custom/audio $UNITY/audio`
+  * **-r**: copy recursively. Use this to copy a folder. Ex: `cp_ch -r $INSTALLER/custom/audio $UNITY/audio`
 Ex2: `cp_ch -r $INSTALLER/custom/audio $UNITY`
 (Note that either work - just like if you were using `cp -R`)
-**-n**: do not backup existing file. Use this for placing files that shouldn't already exist. Ex: `cp_ch -n $INSTALLER/file $UNITY/system/file`
-**-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml). `Ex: cp_ch -i $INSTALLER/file $UNITY/system/file`
+  * **-n**: do not backup existing file. Use this for placing files that shouldn't already exist. Ex: `cp_ch -n $INSTALLER/file $UNITY/system/file`
+  * **-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml). `Ex: cp_ch -i $INSTALLER/file $UNITY/system/file`
 To use custom permissions, just put them at the end of the statement. Ex: `cp_ch -n $INSTALLER/file $UNITY$SYS/file 0755`
 * **prop_process** - Adds props in file to main system.prop file. Useful if you want different props set depending on device/rom/whatever. Ex: `prop_process $INSTALLER/common/customprops.prop`
