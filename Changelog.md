@@ -1,6 +1,7 @@
 ### v3.3 - 2.5.2019
 * Update bash to v5.0 - compiled for api of 17
 * Minapi now 17 - inline with new magisk minapi
+* Fix var insertion into boot scripts
 
 ### v3.2 - 1.15.2019
 * Have device_check check vendor build props too, make case insensitive
