@@ -1,3 +1,7 @@
+### v3.3 - 2.5.2019
+* Update bash to v5.0 - compiled for api of 17
+* Minapi now 17 - inline with new magisk minapi
+
 ### v3.2 - 1.15.2019
 * Have device_check check vendor build props too, make case insensitive
 * Have unity detect if files are populated to install them (remove unecessary vars) - delete files for custom logic rather than setting vars to false from now on (make sure you change your config.sh and script accordingly)
