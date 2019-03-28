@@ -13,7 +13,7 @@
 * Renamed DYNAMICOREO to DYNAMICLIB
 * Fixed out of space issues with magisk 18.1 and older when using compression in zip
 * Updated to new magisk template - MOUNTPATH renamed to MODULEROOT, INSTALLER renamed to TMPDIR, config.sh renamed to install.sh, not compatible with magisk versions older than 18 (Please read revised instructions on homepage)
-Renamed install and uninstall files to unity_filename.sh in common
+* Renamed install and uninstall files to unity_filename.sh in common
 
 ### v3.3 - 2.5.2019
 * Update bash to v5.0 - compiled for api of 17
