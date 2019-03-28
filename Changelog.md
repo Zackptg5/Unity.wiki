@@ -1,3 +1,20 @@
+### v4.0 - 3.28.2019
+* Fix addon main.sh error
+* Allow addons to run: before everything, preinstall only, install only, uninstall only, postuninstall only
+* Removed addon.d support - no real purpose for it plus v2 is out now
+* Move upgrade logic to separate file
+* Cleaned up code
+* Use recommended magisk method for uninstall in bootmode - create remove file (same as if you removed in magisk manager)
+* Overhauled debug log
+* Fixed props for system installs
+* Removed bash - couldn't use it with new magisk template
+* Moved unityfiles out of the way to eliminate confusion
+* Added dynamic xbin like with priv-app
+* Renamed DYNAMICOREO to DYNAMICLIB
+* Fixed out of space issues with magisk 18.1 and older when using compression in zip
+* Updated to new magisk template - MOUNTPATH renamed to MODULEROOT, INSTALLER renamed to TMPDIR, config.sh renamed to install.sh, not compatible with magisk versions older than 18 (Please read revised instructions on homepage)
+Renamed install and uninstall files to unity_filename.sh in common
+
 ### v3.3 - 2.5.2019
 * Update bash to v5.0 - compiled for api of 17
 * Minapi now 17 - inline with new magisk minapi
