@@ -7,18 +7,19 @@ Unity also uses bash rather than the older android shell to make your life even 
 
 ## How do I make a Unity mod?
 1. Grab the latest build from the master branch of this repo
-2. Add you mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#magisk-modules). Note that minMagisk is 1530 for Unity - different from magisk module template/documentation
+2. Add you mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#magisk-modules). Note that Unity is no compatible with magisk versions older than 18
 3. Place your files in their respective directories in the system folder (where they'll be installed to). 2 exceptions to this:
 For apps: if the target device doesn't have a priv-app folder, all priv-app files will be installed to app instead
+For binaries: if target device doesn't have a xbin folder, all xbin files will be installer to bin instead
 For vendor: ALWAYS place in `system/vendor` (regardless of target device vendor partition - unity takes care of this)
-4. Modify config.sh for your mod (instructions for this are in the config.sh file) [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html)
+4. Modify install.sh for your mod (instructions for this are in the config.sh file) [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html)
 5. Modify the post-fs-data.sh, service.sh, and system.prop files in common as you would with any other magisk module
 Proper syntax for props is same as magisk module template: `prop.name=value`
 6. Add sepolicies to common/sepolicy.sh in this format:
 `<Action> <source class> <target class> <permission class> { <permission1 permission2 permission3 etc.> }` 
 Syntax is the same as any magisk/supersu sepolicy statement. Quotes around these sepolicy statements are optional (unity takes care of that). [(See here for more details on sepolicy patching)](https://su.chainfire.eu/#selinux-policies-audits).
-7. Add any custom install logic to common/install.sh
-8. Add any custom uninstall logic to common/uninstall.sh
+7. Add any custom install logic to common/unity_install.sh
+8. Add any custom uninstall logic to common/unity_uninstall.sh
 9. Add any unity addons you want - follow the instructions in each one. **[They can be found here](https://github.com/Zackptg5/Unity-Addons)**
 
 * DO NOT MODIFY ANY OTHER FILES THAN THOSE MENTIONED ABOVE - So all of the files you need to modify are located in the root and common folder of the zip
