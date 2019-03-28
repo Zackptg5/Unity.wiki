@@ -8,7 +8,6 @@
 * Overhauled debug log
 * Fixed props for system installs
 * Removed bash - couldn't use it with new magisk template
-* Moved unityfiles out of the way to eliminate confusion
 * Added dynamic xbin like with priv-app
 * Renamed DYNAMICOREO to DYNAMICLIB
 * Fixed out of space issues with magisk 18.1 and older when using compression in zip
