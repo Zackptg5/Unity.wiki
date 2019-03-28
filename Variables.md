@@ -1,5 +1,5 @@
 # Usable Variables
-* **INSTALLER** - Working directory of installer (source directory/origin of files to be installed)
+* **TMPDIR** - Working directory of installer (source directory/origin of files to be installed)
 * **UNITY** - Location to mod directory - equal to the magisk img directory if magisk, equal to nothing otherwise (destination directory). Note that almost every destination file/folder should be preceded by this variable (Ex: $UNITY/system/lib/file.so)
 * **BOOTMODE** - Equal to `true` if in magisk manager, `false` otherwise
 * **ROOT** - Location of root of file system such as with pixels using supersu (where instead of being nothing, is `/system_root`)
@@ -7,7 +7,9 @@
 * **VEN** - Location of destination vendor folder
 * **MODID** - 'id' from module.prop - the unique identifier for your mod
 * **MODPATH** - if magisk install - path to magisk mod directory. If system install - path to boot script directory. Useful for boot scripts
-* **LIBDIR** - If DYNAMICOREO=true: Equal to /vendor if rom is oreo+, /system otherwise
+* **MODULEROOT** - if magisk install - path to magisk update img
+* **MOUNTEDROOT** - if magisk install - path to currently mounted magisk img (if in twrp, same as MODULEROOT)
+* **LIBDIR** - If DYNAMICLIB=true: Equal to /vendor if rom is oreo+, /system otherwise
 * **LIBPATCH** - Same as libdir but formatted for sed with standard '/' delimiter
 * **MAGISK** - Set to 'true' if magisk is detected, 'false' otherwise - Useful if you want parts to only run with/without magisk installs
 * **API** - Taken from build.prop. Equal to the API version of the rom installed
