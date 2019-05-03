@@ -1,3 +1,8 @@
+### v4.1 - 5.3.2019
+* Bug fix in uninstall.sh
+* Bug fix for LOS Su detection
+* Update scripting and tools to magisk 19.1
+
 ### v4.0 - 3.28.2019
 * Fix addon main.sh error
 * Allow addons to run: before everything, preinstall only, install only, uninstall only, postuninstall only
