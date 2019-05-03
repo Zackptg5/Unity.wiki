@@ -3,6 +3,7 @@
 * **ui_print** - Prints out message. Ex: `ui_print "Unity is awesome"`
 * **grep_prop** - gets a variable's value from specified file. Ex: `grep_prop id /system/build.prop`
 * **is_mounted** - Checks if partition is mounted. Returns a value if it is, returns nothing otherwise. Ex: is_mounted /magisk
+* **mount_part** - Mounts partition as rw. Ex: `mount_part /odm`
 * **abort** - Prints message, unmounts partitions, and exits installer with error code of 1. Ex: `abort "!Error! Exiting installer!"`
 * **set_perm** - Only applicable to config.sh - see file for examples. Sets the permissions of the file
 * **set_perm_recursive** - Only applicable to config.sh - see file for examples. Sets the permissions of the folder and all files in it recurssively
