@@ -16,7 +16,8 @@ To add as late_start service script: install_script -l $TMPDIR/common/script.sh
 Has 3 different flags:
   * **-r**: copy recursively. Use this to copy a folder. Ex: `cp_ch -r $TMPDIR/custom/audio $UNITY/audio`
 Ex2: `cp_ch -r $TMPDIR/custom/audio $UNITY`
-(Note that either work - just like if you were using `cp -R` - The source directory will be placed INSIDE the target directory UNLESS the target directory doesn't exist)
+(Note that either work - just like if you were using `cp -R`:
+The source directory will be placed INSIDE the target directory UNLESS the target directory doesn't exist - in the above example, we're assuming that audio directory doesn't exist)
   * **-n**: do not backup existing file. Use this for placing files that shouldn't already exist. Ex: `cp_ch -n $TMPDIR/file $UNITY/system/file`
   * **-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml). `Ex: cp_ch -i $TMPDIR/file $UNITY/system/file`
 To use custom permissions, just put them at the end of the statement. Ex: `cp_ch -n $TMPDIR/file $UNITY$SYS/file 0755`
