@@ -20,7 +20,7 @@
 * **ARCH** - Equal to the cpu type of the device - equal to `arm`, `arm64`, `x86`, or `x86_64`
 * **ARCH32** - Equal to the simplified cpu type of the device - equal to 'arm' or 'x86'
 * **IS64BIT** - Set to 'true' if 64 bit capable device is detected, set to 'false' otherwise
-* **ORIGDIR** - The original directory for device files (original files unaffected by magisk mounting). Equals `MAGISKTMP/mirror` if in BOOTMODE, nothing otherwise (MAGISKTMP=`/sbin/.magisk` for magisk 18+ and `/sbin/.core` for older versions). This is useful if you're copying files from the device to your mod for modification.
+* **ORIGDIR** - The original directory for device files (original files unaffected by magisk mounting). Equals `MAGISKTMP/mirror` if in BOOTMODE, nothing otherwise (MAGISKTMP=`/sbin/.magisk` for magisk 18+). This is useful if you're copying files from the device to your mod for modification.
 * **ORIGVEN** - Equal to the original vendor directory. This is more complex than you'd think with magisk or else I wouldn't have it here
 
 ## Variables for boot scripts (differ slightly from main installer ones)
