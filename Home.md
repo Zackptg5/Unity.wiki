@@ -3,8 +3,6 @@
 ## What is Unity?
 Unity is an android template mod that allows you to create an installer that will properly place your files for any root solution, on any device. So rather than stressing about installing your mod, you can focusing on actually developing it.
 
-Unity also uses bash rather than the older android shell to make your life even easier
-
 ## How do I make a Unity mod?
 1. Grab the latest build from the master branch of this repo
 2. Add you mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#magisk-modules). Note that Unity is no compatible with magisk versions older than 18
