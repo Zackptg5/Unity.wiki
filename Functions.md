@@ -3,7 +3,7 @@
 * **ui_print** - Prints out message. Ex: `ui_print "Unity is awesome"`
 * **grep_prop** - gets a variable's value from specified file. Ex: `grep_prop id /system/build.prop`
 * **is_mounted** - Checks if partition is mounted. Returns a value if it is, returns nothing otherwise. Ex: is_mounted /magisk
-* **mount_part** - Mounts partition as rw. Ex: `mount_part /odm`
+* **mount_part** - Mounts partition as rw. Ex: `mount_part /odm` (You'll probably want to unmount it after you're done - Ex: `umount -l /odm`)
 * **abort** - Prints message, unmounts partitions, and exits installer with error code of 1. Ex: `abort "!Error! Exiting installer!"`
 * **set_perm** - Only applicable to config.sh - see file for examples. Sets the permissions of the file
 * **set_perm_recursive** - Only applicable to config.sh - see file for examples. Sets the permissions of the folder and all files in it recurssively
@@ -19,6 +19,6 @@ Ex2: `cp_ch -r $TMPDIR/custom/audio $UNITY`
 (Note that either work - just like if you were using `cp -R`:
 The source directory will be placed INSIDE the target directory UNLESS the target directory doesn't exist - in the above example, we're assuming that audio directory doesn't exist)
   * **-n**: do not backup existing file. Use this for placing files that shouldn't already exist. Ex: `cp_ch -n $TMPDIR/file $UNITY/system/file`
-  * **-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml). `Ex: cp_ch -i $TMPDIR/file $UNITY/system/file`
+  * **-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml). `Ex: cp_ch -i $TMPDIR/file $UNITY/system/file`<br/>
 To use custom permissions, just put them at the end of the statement. Ex: `cp_ch -n $TMPDIR/file $UNITY$SYS/file 0755`
 * **prop_process** - Adds props in file to main system.prop file. Useful if you want different props set depending on device/rom/whatever. Ex: `prop_process $TMPDIR/common/customprops.prop`
