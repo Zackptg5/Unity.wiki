@@ -25,7 +25,7 @@ Syntax is the same as any magisk/supersu sepolicy statement. Quotes around these
 
 #### Due to the variance between devices and root solutions, there's quite a few functions and variables, some of which you can use for your mod:
 **[Variables](https://github.com/Zackptg5/Unity/wiki/Variables)**<br/>
-**[Functions](https://github.com/Zackptg5/Unity/wiki/Functions)**<br>/
+**[Functions](https://github.com/Zackptg5/Unity/wiki/Functions)**<br/>
 
 ***
 ### [Support Thread](https://forum.xda-developers.com/android/software/module-audio-modification-library-t3579612)
