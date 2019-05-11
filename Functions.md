@@ -32,7 +32,7 @@ The source directory will be placed INSIDE the target directory UNLESS the targe
 Ex: `cp_ch -n $TMPDIR/file $UNITY/system/file`
   * **-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml).<br/.
 Ex: `cp_ch -i $TMPDIR/file $UNITY/system/file`
-* To use custom permissions, just put them at the end of the statement.<br/>
+  * To use custom permissions, just put them at the end of the statement.<br/>
 Ex: `cp_ch -n $TMPDIR/file $UNITY$SYS/file 0755`
 * **prop_process** - Adds props in file to main system.prop file. Useful if you want different props set depending on device/rom/whatever.<br/>
 Ex: `prop_process $TMPDIR/common/customprops.prop`
