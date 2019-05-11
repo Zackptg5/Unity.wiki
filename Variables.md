@@ -2,7 +2,6 @@
 * **TMPDIR** - Working directory of installer (source directory/origin of files to be installed)
 * **UNITY** - Location to mod directory - equal to the magisk img directory if magisk, equal to nothing otherwise (destination directory). Note that almost every destination file/folder should be preceded by this variable (Ex: $UNITY/system/lib/file.so)
 * **BOOTMODE** - Equal to `true` if in magisk manager, `false` otherwise
-* **ROOT** - Location of root of file system such as with pixels using supersu (where instead of being nothing, is `/system_root`)
 * **SYS** - Location of destination system folder - this is always equal to `/system` in the installer so it's real use is for boot and terminal scripts (always works due to how it's mounted during the install)
 * **VEN** - Location of destination vendor folder
 * **MODID** - 'id' from module.prop - the unique identifier for your mod
@@ -20,11 +19,11 @@
 * **ARCH** - Equal to the cpu type of the device - equal to `arm`, `arm64`, `x86`, or `x86_64`
 * **ARCH32** - Equal to the simplified cpu type of the device - equal to 'arm' or 'x86'
 * **IS64BIT** - Set to 'true' if 64 bit capable device is detected, set to 'false' otherwise
-* **ORIGDIR** - The original directory for device files (original files unaffected by magisk mounting). Equals `MAGISKTMP/mirror` if in BOOTMODE, nothing otherwise (MAGISKTMP=`/sbin/.magisk` for magisk 18+). This is useful if you're copying files from the device to your mod for modification.
+* **ORIGDIR** - The original directory for device files (original files unaffected by magisk mounting). Equals `$MAGISKTMP/mirror` if in BOOTMODE, nothing otherwise (MAGISKTMP=`/sbin/.magisk` for magisk 18+). This is useful if you're copying files from the device to your mod for modification.
 * **ORIGVEN** - Equal to the original vendor directory. This is more complex than you'd think with magisk or else I wouldn't have it here
 
 ## Variables for boot scripts (differ slightly from main installer ones)
-* **ROOT** - Same as before
+* **ROOT** - Location of root of file system such as with pixels using supersu (where instead of being nothing, is `/system_root`)
 * **SYS** - Location of system folder - equal to $ROOT/system
 * **VEN** - Same as before
 * **MODID** - Same as before
