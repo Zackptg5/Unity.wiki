@@ -1,3 +1,13 @@
+### v4.2 - 5.16.2019
+* Fix MOUNTEDROOT variable bug
+* Added back addon.d support (v1 and v2)
+* Added direct sepolicy patch option
+* Added addon.d support for ramdisk patching too - if no addon.d support, old logic is used (removal of mod)
+* SYSOVER bug fix
+* check_api function fix
+* Fix $ORIGVEN variable for system as root devices
+* Have abort properly unmount magisk img
+
 ### v4.1 - 5.3.2019
 * Bug fix in uninstall.sh
 * Bug fix for LOS Su detection
