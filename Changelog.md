@@ -1,3 +1,7 @@
+### v4.3 - 8.2.2019
+* Went back to old debug log paths
+* Changed paths for AK3 addon, removed Ramdisk-Patcher paths
+
 ### v4.2 - 5.16.2019
 * Fix MOUNTEDROOT variable bug
 * Added back addon.d support (v1 and v2)
