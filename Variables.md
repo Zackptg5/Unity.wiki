@@ -32,4 +32,6 @@
 * **LIBDIR** - Same as before
 * **SYSOVER** - Same as before (see install.sh)
 * **INFO** - Equal to the INFO file (contains a list of all installed files not in magisk mod directory)
-* **MOUNTPATH, MODPATH, MODULEROOT, MOUNTEDROOT** - All are equal to MOUNTEDROOT since that's where everything will be
+* **MODID** * - Same as before
+* **MOUNTPATH, MODULEROOT, MOUNTEDROOT** - All are equal to MOUNTEDROOT since that's where everything will be
+* **MODPATH** - Equal to $MOUNTEDPATH/$MODID
