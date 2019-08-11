@@ -1,3 +1,6 @@
+### v4.4 - 8.10.2019
+* Removed AK3 addon - no more ramdisk patching addons - just use AK3 straight up
+
 ### v4.3 - 8.2.2019
 * Went back to old debug log paths
 * Changed paths for AK3 addon, removed Ramdisk-Patcher paths
