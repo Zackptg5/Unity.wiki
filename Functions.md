@@ -30,7 +30,7 @@ Ex2: `cp_ch -r $TMPDIR/custom/audio $UNITY`<br/>
 The source directory will be placed INSIDE the target directory UNLESS the target directory doesn't exist - in the above example, we're assuming that audio directory doesn't exist)
   * **-n**: do not backup existing file. Use this for placing files that shouldn't already exist.<br/>
 Ex: `cp_ch -n $TMPDIR/file $UNITY/system/file`
-  * **-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml).<br/.
+  * **-i**: same as `-n` and but also exclude from mod INFO file. This means that the file won't be backed up with addon.d supported roms and that it also won't be uninstalled when mod is uninstalled. Use this for existing files that will be patched (like mixer_paths.xml).<br/>
 Ex: `cp_ch -i $TMPDIR/file $UNITY/system/file`
   * To use custom permissions, just put them at the end of the statement.<br/>
 Ex: `cp_ch -n $TMPDIR/file $UNITY$SYS/file 0755`
