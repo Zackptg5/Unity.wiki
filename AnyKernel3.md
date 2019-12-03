@@ -1,5 +1,3 @@
-# AK3
-
 ## What is AK3?
 AK3 is a template for kernels and ramdisk modifications by osm0sis. [Check out the repo here for more information on it.](https://github.com/osm0sis/AnyKernel3)
 
