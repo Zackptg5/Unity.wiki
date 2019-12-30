@@ -4,7 +4,6 @@
 * Complete restructuring for latest magisk module template: magisk < 19 deprecated - only compatible with magisk 19+ now
 * sepolicy.sh renamed to sepolicy.rule - new syntax - see wiki
 * Behaves like normal magisk module if flashed in mag manager - always overwrites old install
-* Got rid of uninstall.sh - feel free to use your own if you want
 * Removed MODULEROOT variable - use MODPATH now instead - everything got much simpler due to above
 * Removed MOUNTPATH variable in boot scripts - use MODPATH instead
 * Removed NVBASE variable support for boot scripts - it's always /data/adb so just use the hard path
