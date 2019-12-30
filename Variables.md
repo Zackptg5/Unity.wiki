@@ -1,11 +1,10 @@
 # Usable Variables (Other than ones in install.sh)
-* **TMPDIR** - Working directory of installer (source directory/origin of files to be installed)
+* **MODPATH** - Working directory of installer (source directory/origin of files to be installed) - note that for magisk installs, this is also the destination path as well - files are all extracted to MODPATH in the beginning
 * **UNITY** - Location to mod directory - equal to the magisk img directory if magisk, equal to nothing otherwise (destination directory). Note that almost every destination file/folder should be preceded by this variable (Ex: $UNITY/system/lib/file.so)
 * **BOOTMODE** - Equal to `true` if in magisk manager, `false` otherwise
 * **SYS** - Location of destination system folder - this is always equal to `/system` in the installer so it's real use is for boot and terminal scripts (always works due to how it's mounted during the install)
 * **VEN** - Location of destination vendor folder
 * **MODID** - 'id' from module.prop - the unique identifier for your mod
-* **MODPATH** - if magisk install - path to destination magisk mod directory
 * **MODULEROOT** - if magisk install - path to magisk update img
 * **MOUNTEDROOT** - if magisk install - path to currently mounted magisk img (if in twrp, same as MODULEROOT)
 * **NVBASE** - if magisk install - path to magisk files (usually /data/adb), if system install - path of boot scripts (like /system/etc/init.d)
@@ -28,10 +27,8 @@
 * **VEN** - Same as before
 * **MODID** - Same as before
 * **MAGISK** - Same as before
-* **NVBASE** - Same as before
 * **LIBDIR** - Same as before
 * **SYSOVER** - Same as before (see install.sh)
 * **INFO** - Equal to the INFO file (contains a list of all installed files not in magisk mod directory)
 * **MODID** * - Same as before
-* **MOUNTPATH, MODULEROOT, MOUNTEDROOT** - All are equal to MOUNTEDROOT since that's where everything will be
 * **MODPATH** - Equal to $MOUNTEDPATH/$MODID
