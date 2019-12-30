@@ -31,4 +31,4 @@
 * **SYSOVER** - Same as before (see install.sh)
 * **INFO** - Equal to the INFO file (contains a list of all installed files not in magisk mod directory)
 * **MODID** * - Same as before
-* **MODPATH** - Equal to $MOUNTEDPATH/$MODID
+* **MODPATH** - Equal to current directory
