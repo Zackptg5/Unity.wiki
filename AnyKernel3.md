@@ -4,12 +4,12 @@ AK3 is a template for kernels and ramdisk modifications by osm0sis. [Check out t
 ## How can I add this to unity?
 There's a number of ways you can do this but one way is to:
 1. Include zip binaries in external tools addon (you'll need to compile them from here: https://github.com/Zackptg5/ndkzip or grab them from somewhere else)
-2. Download AnyKernel3 from osm0sis' github and place it in base of installer
+2. Download AnyKernel3 from osm0sis' github and place it in common folder
 3. Add this function wherever you want ak3 to be run (such as in unity_install):
 `run_ak3() {
-  cp -rf $UF/tools/* $TMPDIR/AnyKernel3/tools
-  cp_ch -i $TMPDIR/AnyKernel3/META-INF/com/google/android/update-binary $TMPDIR/ak3/META-INF/com/google/android/update-binary 0755
-  cd $TMPDIR/AnyKernel3
+  cp -rf $UF/tools/* $MODPATH/common/AnyKernel3/tools
+  cp_ch -i $MODPATH/common/AnyKernel3/META-INF/com/google/android/update-binary $TMPDIR/ak3/META-INF/com/google/android/update-binary 0755
+  cd $MODPATH/common/AnyKernel3
   zip -qr0 $TMPDIR/ak3 .
   cd /
   $TMPDIR/ak3/META-INF/com/google/android/update-binary 1 $OUTFD $TMPDIR/ak3.zip
