@@ -4,7 +4,8 @@
 Unity is an android template mod that allows you to create an installer that will properly place your files for any root solution, on any device. So rather than stressing about installing your mod, you can focusing on actually developing it.
 
 ## How do I make a Unity mod?
-1. Grab the latest build from the master branch of this repo
+1. Grab the latest build from the master branch of this repo:
+`git clone --recurse-submodules https://github.com/Zackptg5/Unity`
 2. Add you mod info the module.prop. [(See here for what each variable is)](https://topjohnwu.github.io/Magisk/guides.html#magisk-modules). Note that Unity is no compatible with magisk versions older than 19
 3. Place your files in their respective directories in the system folder (where they'll be installed to). 3 exceptions to this:<br/>
 For apps: if the target device doesn't have a priv-app folder, all priv-app files will be installed to app instead<br/>
