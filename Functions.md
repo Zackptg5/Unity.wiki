@@ -10,8 +10,8 @@ Ex: `is_mounted /magisk`
 Ex: `mount_part /odm` (You'll probably want to unmount it after you're done - Ex: `umount -l /odm`)
 * **abort** - Prints message, unmounts partitions, and exits installer with error code of 1.<br/>
 Ex: `abort "!Error! Exiting installer!"`
-* **set_perm** - Only applicable to config.sh - see file for examples. Sets the permissions of the file
-* **set_perm_recursive** - Only applicable to config.sh - see file for examples. Sets the permissions of the folder and all files in it recurssively
+* **set_perm** - Only applicable to customize.sh - see file for examples. Sets the permissions of the file
+* **set_perm_recursive** - Only applicable to customize.sh - see file for examples. Sets the permissions of the folder and all files in it recurssively
 * **mktouch** - Creates an empty file, the directories for that file, and optionally, writes to the file.<br/>
 Ex: `mktouch /system/etc/exlib.so`<br/>
 Ex2: `mktouch /system/etc/excfg.conf "example text"`
