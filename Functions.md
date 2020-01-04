@@ -5,7 +5,7 @@ Ex: `ui_print "Unity is awesome"`
 * **grep_prop** - gets a variable's value from specified file.<br/>
 Ex: `grep_prop id /system/build.prop`
 * **is_mounted** - Checks if partition is mounted. Returns a value if it is, returns nothing otherwise.<br/>
-Ex: is_mounted /magisk
+Ex: `is_mounted /magisk`
 * **mount_part** - Mounts partition as rw.<br/>
 Ex: `mount_part /odm` (You'll probably want to unmount it after you're done - Ex: `umount -l /odm`)
 * **abort** - Prints message, unmounts partitions, and exits installer with error code of 1.<br/>
