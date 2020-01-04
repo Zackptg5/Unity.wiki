@@ -1,4 +1,4 @@
-# Usable Variables (Other than ones in install.sh)
+# Usable Variables (Other than ones in customize.sh)
 * **MODPATH** - Working directory of installer (source directory/origin of files to be installed) - note that for magisk installs, this is also the destination path as well - files are all extracted to MODPATH in the beginning
 * **UNITY** - Location to mod directory - equal to the magisk img directory if magisk, equal to nothing otherwise (destination directory). Note that almost every destination file/folder should be preceded by this variable (Ex: $UNITY/system/lib/file.so)
 * **BOOTMODE** - Equal to `true` if in magisk manager, `false` otherwise
