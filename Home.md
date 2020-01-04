@@ -12,7 +12,7 @@ For apps: if the target device doesn't have a priv-app folder, all priv-app file
 For binaries: if target device doesn't have a xbin folder, all xbin files will be installer to bin instead<br/>
 For vendor: ALWAYS place in `system/vendor` (regardless of target device vendor partition - unity takes care of this)
 4. Modify customize.sh for your mod (instructions for this are in the customize.sh file)
-5. Modify the post-fs-data.sh, service.rule, and system.prop files in common as you would with any other magisk module [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html#boot-scripts)
+5. Modify the post-fs-data.sh, service.sh, and system.prop files in common as you would with any other magisk module [(See here for documentation on post-fs-data vs service boot scripts)](https://topjohnwu.github.io/Magisk/guides.html#boot-scripts)
 Proper syntax for props is same as magisk module template: `prop.name=value`
 6. Add sepolicies to common/sepolicy.rule in this format:
 `<Action> <source class> <target class> <permission class> { <permission1 permission2 permission3 etc.> }` 
